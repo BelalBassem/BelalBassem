@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390" role="img" aria-labelledby="title">
+  <title id="title">3D contribution calendar preview</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#101820"/></linearGradient>
+    <g id="tile"><path d="M0 8 14 0l14 8-14 8z" fill="#d7f5df"/><path d="M14 16v9L0 17V8z" fill="#8bcf9c"/><path d="M14 16l14-8v9l-14 8z" fill="#4d9f64"/></g>
+    <g id="low"><path d="M0 8 14 0l14 8-14 8z" fill="#56d364"/><path d="M14 16v17L0 25V8z" fill="#29913e"/><path d="M14 16l14-8v17l-14 8z" fill="#1f6f32"/></g>
+    <g id="mid"><path d="M0 8 14 0l14 8-14 8z" fill="#3fb950"/><path d="M14 16v31L0 39V8z" fill="#238636"/><path d="M14 16l14-8v31l-14 8z" fill="#196c2e"/></g>
+    <g id="high"><path d="M0 8 14 0l14 8-14 8z" fill="#2ea043"/><path d="M14 16v55L0 63V8z" fill="#238636"/><path d="M14 16l14-8v55l-14 8z" fill="#145c27"/></g>
+  </defs>
+  <rect width="900" height="390" rx="8" fill="url(#bg)"/>
+  <g transform="translate(76 130)">
+    <g transform="translate(0 0)"><use href="#tile"/><use href="#tile" x="30"/><use href="#low" x="60"/><use href="#tile" x="90"/><use href="#mid" x="120"/><use href="#tile" x="150"/><use href="#tile" x="180"/><use href="#high" x="210"/><use href="#tile" x="240"/><use href="#low" x="270"/><use href="#tile" x="300"/><use href="#mid" x="330"/><use href="#tile" x="360"/><use href="#tile" x="390"/><use href="#high" x="420"/><use href="#tile" x="450"/><use href="#low" x="480"/><use href="#tile" x="510"/><use href="#mid" x="540"/><use href="#tile" x="570"/><use href="#low" x="600"/><use href="#tile" x="630"/></g>
+    <g transform="translate(15 26)"><use href="#tile"/><use href="#mid" x="30"/><use href="#tile" x="60"/><use href="#tile" x="90"/><use href="#low" x="120"/><use href="#tile" x="150"/><use href="#mid" x="180"/><use href="#tile" x="210"/><use href="#tile" x="240"/><use href="#high" x="270"/><use href="#tile" x="300"/><use href="#low" x="330"/><use href="#tile" x="360"/><use href="#mid" x="390"/><use href="#tile" x="420"/><use href="#tile" x="450"/><use href="#low" x="480"/><use href="#high" x="510"/><use href="#tile" x="540"/><use href="#tile" x="570"/><use href="#mid" x="600"/><use href="#tile" x="630"/></g>
+    <g transform="translate(30 52)"><use href="#tile"/><use href="#tile" x="30"/><use href="#high" x="60"/><use href="#tile" x="90"/><use href="#tile" x="120"/><use href="#mid" x="150"/><use href="#tile" x="180"/><use href="#low" x="210"/><use href="#tile" x="240"/><use href="#tile" x="270"/><use href="#mid" x="300"/><use href="#tile" x="330"/><use href="#high" x="360"/><use href="#tile" x="390"/><use href="#low" x="420"/><use href="#tile" x="450"/><use href="#mid" x="480"/><use href="#tile" x="510"/><use href="#tile" x="540"/><use href="#low" x="570"/><use href="#tile" x="600"/><use href="#mid" x="630"/></g>
+    <g transform="translate(45 78)"><use href="#low"/><use href="#tile" x="30"/><use href="#tile" x="60"/><use href="#mid" x="90"/><use href="#tile" x="120"/><use href="#tile" x="150"/><use href="#high" x="180"/><use href="#tile" x="210"/><use href="#low" x="240"/><use href="#tile" x="270"/><use href="#tile" x="300"/><use href="#mid" x="330"/><use href="#tile" x="360"/><use href="#low" x="390"/><use href="#tile" x="420"/><use href="#high" x="450"/><use href="#tile" x="480"/><use href="#tile" x="510"/><use href="#mid" x="540"/><use href="#tile" x="570"/><use href="#low" x="600"/><use href="#tile" x="630"/></g>
+  </g>
+  <g fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="14">
+    <text x="86" y="320">Jan</text><text x="205" y="320">Mar</text><text x="330" y="320">May</text><text x="455" y="320">Jul</text><text x="580" y="320">Sep</text><text x="705" y="320">Nov</text>
+  </g>
+</svg>
