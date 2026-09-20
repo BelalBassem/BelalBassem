@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="260" viewBox="0 0 680 260" role="img" aria-labelledby="title desc">
+  <title id="title">Most used languages</title>
+  <desc id="desc">Languages aggregated from BelalBassem public, non-fork repositories.</desc>
+  <style>
+    .title { fill: #e6edf3; font: 700 24px "Comic Sans MS", "Comic Sans", cursive; }
+    .legend { fill: #c9d1d9; font: 16px "Comic Sans MS", "Comic Sans", cursive; }
+    .empty { fill: #8b949e; font: 17px "Comic Sans MS", "Comic Sans", cursive; }
+  </style>
+  <rect width="680" height="260" rx="8" fill="#0d1117"/>
+  <text x="22" y="37" class="title">LANGUAGE MATRIX</text>
+  <clipPath id="bar"><rect x="22" y="58" width="636" height="18" rx="9"/></clipPath>
+  <g clip-path="url(#bar)"><rect x="22" y="58" width="190.88" height="18" fill="#e38c00"/><rect x="212.8801947717867" y="58" width="166.74" height="18" fill="#b07219"/><rect x="379.6154408263849" y="58" width="126.98" height="18" fill="#512bd4"/><rect x="506.59493293383724" y="58" width="93.25" height="18" fill="#178600"/><rect x="599.8427071325052" y="58" width="58.16" height="18" fill="#555555"/></g>
+  <g><circle cx="30" cy="111" r="6" fill="#e38c00"/><text x="46" y="116" class="legend">TSQL 30.0%</text><circle cx="350" cy="111" r="6" fill="#b07219"/><text x="366" y="116" class="legend">Java 26.2%</text><circle cx="30" cy="145" r="6" fill="#512bd4"/><text x="46" y="150" class="legend">ASP.NET 20.0%</text><circle cx="350" cy="145" r="6" fill="#178600"/><text x="366" y="150" class="legend">C# 14.7%</text><circle cx="30" cy="179" r="6" fill="#555555"/><text x="46" y="184" class="legend">C 9.1%</text></g>
+</svg>

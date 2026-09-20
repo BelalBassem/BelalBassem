@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="58" viewBox="0 0 680 58" role="img" aria-label="Contribution calendar">
+  <rect width="680" height="58" fill="#0d1117"/>
+  <path d="M22 46h636" stroke="#30363d"/>
+  <text x="22" y="36" fill="#e6edf3" font-family="Comic Sans MS, Comic Sans, cursive" font-size="27" font-weight="700">CONTRIBUTION CALENDAR</text>
+  <circle cx="646" cy="28" r="5" fill="#56d364"/>
+  <circle cx="628" cy="28" r="5" fill="#2ea043"/>
+</svg>

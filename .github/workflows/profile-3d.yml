@@ -7,6 +7,7 @@ on:
     paths:
       - README.md
       - .github/workflows/profile-3d.yml
+      - scripts/generate-language-stats.mjs
   schedule:
     - cron: "0 1 * * *"
   workflow_dispatch:
@@ -27,11 +28,17 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
-      - name: Commit generated calendar
+      - name: Generate language statistics
+        run: node scripts/generate-language-stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USERNAME: ${{ github.repository_owner }}
+
+      - name: Commit generated profile graphics
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add profile-3d-contrib
-          if git commit -m "chore: update 3D contribution calendar"; then
+          git add profile-3d-contrib assets/languages.svg
+          if git commit -m "chore: update profile graphics"; then
             git push
           fi
