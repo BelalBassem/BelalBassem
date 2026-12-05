@@ -1,0 +1,8 @@
+-r requirements-heatmap.txt
+
+# Local portrait generation
+Pillow
+pillow-heif
+numpy
+opencv-python
+rembg[cpu]
