@@ -1850,16 +1850,18 @@
       "date": "2026-12-18",
       "count": 0,
       "level": 0
+    },
+    {
+      "date": "2026-12-19",
+      "count": 0,
+      "level": 0
     }
   ],
   "stats": {
     "total": 305,
     "active_days": 77,
-    "current_streak": 1,
-    "current_streak_dates": [
-      "2026-12-17",
-      "2026-12-17"
-    ],
+    "current_streak": 0,
+    "current_streak_dates": null,
     "longest_streak": 6,
     "longest_streak_dates": [
       "2026-05-06",
