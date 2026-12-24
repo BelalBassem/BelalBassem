@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="250" viewBox="0 0 860 250" role="img" aria-labelledby="title description">
   <title id="title">GitHub activity for BelalBassem</title>
-  <desc id="description">305 visible contributions in the last year. Dec 21, 2025 – Dec 23, 2026.</desc>
+  <desc id="description">378 visible contributions in the last year. Dec 21, 2025 – Dec 24, 2026.</desc>
   <style>
     @keyframes enter {
       from { opacity: 0; transform: translateY(-5px); }
@@ -16,7 +16,7 @@
   <text x="32" y="24" fill="#a4b3c1" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12">contributions.sh</text>
   <g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
     <text x="24" y="71" fill="#f0f5fa" font-size="20" font-weight="700">GitHub activity</text>
-    <text x="836" y="69" fill="#a4b3c1" font-size="12" text-anchor="end">Dec 21, 2025 – Dec 23, 2026</text>
+    <text x="836" y="69" fill="#a4b3c1" font-size="12" text-anchor="end">Dec 21, 2025 – Dec 24, 2026</text>
     <g fill="#a4b3c1" font-size="11">
       <text x="24" y="131">Mon</text>
       <text x="24" y="159">Wed</text>
@@ -35,11 +35,11 @@
       <text x="755" y="99">Dec</text>
     </g>
     <rect class="day" x="69" y="108" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 75ms"><title>2025-12-21 · 0 contributions</title></rect>
-    <rect class="day" x="69" y="122" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 92ms"><title>2025-12-22 · 5 contributions</title></rect>
+    <rect class="day" x="69" y="122" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 92ms"><title>2025-12-22 · 5 contributions</title></rect>
     <rect class="day" x="69" y="136" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 109ms"><title>2025-12-23 · 0 contributions</title></rect>
     <rect class="day" x="69" y="150" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 126ms"><title>2025-12-24 · 0 contributions</title></rect>
     <rect class="day" x="69" y="164" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 143ms"><title>2025-12-25 · 0 contributions</title></rect>
-    <rect class="day" x="69" y="178" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 160ms"><title>2025-12-26 · 4 contributions</title></rect>
+    <rect class="day" x="69" y="178" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 160ms"><title>2025-12-26 · 4 contributions</title></rect>
     <rect class="day" x="69" y="192" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 177ms"><title>2025-12-27 · 3 contributions</title></rect>
     <rect class="day" x="83" y="108" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 92ms"><title>2025-12-28 · 0 contributions</title></rect>
     <rect class="day" x="83" y="122" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 109ms"><title>2025-12-29 · 0 contributions</title></rect>
@@ -71,7 +71,7 @@
     <rect class="day" x="125" y="192" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 245ms"><title>2026-01-24 · 0 contributions</title></rect>
     <rect class="day" x="139" y="108" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 160ms"><title>2026-01-25 · 0 contributions</title></rect>
     <rect class="day" x="139" y="122" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 177ms"><title>2026-01-26 · 0 contributions</title></rect>
-    <rect class="day" x="139" y="136" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 194ms"><title>2026-01-27 · 2 contributions</title></rect>
+    <rect class="day" x="139" y="136" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 194ms"><title>2026-01-27 · 0 contributions</title></rect>
     <rect class="day" x="139" y="150" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 211ms"><title>2026-01-28 · 0 contributions</title></rect>
     <rect class="day" x="139" y="164" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 228ms"><title>2026-01-29 · 0 contributions</title></rect>
     <rect class="day" x="139" y="178" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 245ms"><title>2026-01-30 · 0 contributions</title></rect>
@@ -148,7 +148,7 @@
     <rect class="day" x="279" y="192" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 432ms"><title>2026-04-11 · 0 contributions</title></rect>
     <rect class="day" x="293" y="108" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 347ms"><title>2026-04-12 · 6 contributions</title></rect>
     <rect class="day" x="293" y="122" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 364ms"><title>2026-04-13 · 3 contributions</title></rect>
-    <rect class="day" x="293" y="136" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 381ms"><title>2026-04-14 · 4 contributions</title></rect>
+    <rect class="day" x="293" y="136" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 381ms"><title>2026-04-14 · 4 contributions</title></rect>
     <rect class="day" x="293" y="150" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 398ms"><title>2026-04-15 · 1 contribution</title></rect>
     <rect class="day" x="293" y="164" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 415ms"><title>2026-04-16 · 0 contributions</title></rect>
     <rect class="day" x="293" y="178" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 432ms"><title>2026-04-17 · 0 contributions</title></rect>
@@ -167,15 +167,15 @@
     <rect class="day" x="321" y="164" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 449ms"><title>2026-04-30 · 6 contributions</title></rect>
     <rect class="day" x="321" y="178" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 466ms"><title>2026-05-01 · 0 contributions</title></rect>
     <rect class="day" x="321" y="192" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 483ms"><title>2026-05-02 · 1 contribution</title></rect>
-    <rect class="day" x="335" y="108" width="11" height="11" rx="2.5" fill="#26a641" style="--delay: 398ms"><title>2026-05-03 · 10 contributions</title></rect>
+    <rect class="day" x="335" y="108" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 398ms"><title>2026-05-03 · 10 contributions</title></rect>
     <rect class="day" x="335" y="122" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 415ms"><title>2026-05-04 · 0 contributions</title></rect>
     <rect class="day" x="335" y="136" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 432ms"><title>2026-05-05 · 0 contributions</title></rect>
     <rect class="day" x="335" y="150" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 449ms"><title>2026-05-06 · 3 contributions</title></rect>
-    <rect class="day" x="335" y="164" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 466ms"><title>2026-05-07 · 5 contributions</title></rect>
-    <rect class="day" x="335" y="178" width="11" height="11" rx="2.5" fill="#26a641" style="--delay: 483ms"><title>2026-05-08 · 9 contributions</title></rect>
-    <rect class="day" x="335" y="192" width="11" height="11" rx="2.5" fill="#26a641" style="--delay: 500ms"><title>2026-05-09 · 10 contributions</title></rect>
-    <rect class="day" x="349" y="108" width="11" height="11" rx="2.5" fill="#39d353" style="--delay: 415ms"><title>2026-05-10 · 12 contributions</title></rect>
-    <rect class="day" x="349" y="122" width="11" height="11" rx="2.5" fill="#39d353" style="--delay: 432ms"><title>2026-05-11 · 14 contributions</title></rect>
+    <rect class="day" x="335" y="164" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 466ms"><title>2026-05-07 · 5 contributions</title></rect>
+    <rect class="day" x="335" y="178" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 483ms"><title>2026-05-08 · 9 contributions</title></rect>
+    <rect class="day" x="335" y="192" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 500ms"><title>2026-05-09 · 10 contributions</title></rect>
+    <rect class="day" x="349" y="108" width="11" height="11" rx="2.5" fill="#26a641" style="--delay: 415ms"><title>2026-05-10 · 12 contributions</title></rect>
+    <rect class="day" x="349" y="122" width="11" height="11" rx="2.5" fill="#26a641" style="--delay: 432ms"><title>2026-05-11 · 14 contributions</title></rect>
     <rect class="day" x="349" y="136" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 449ms"><title>2026-05-12 · 0 contributions</title></rect>
     <rect class="day" x="349" y="150" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 466ms"><title>2026-05-13 · 1 contribution</title></rect>
     <rect class="day" x="349" y="164" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 483ms"><title>2026-05-14 · 1 contribution</title></rect>
@@ -276,7 +276,7 @@
     <rect class="day" x="545" y="122" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 670ms"><title>2026-08-17 · 0 contributions</title></rect>
     <rect class="day" x="545" y="136" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 687ms"><title>2026-08-18 · 0 contributions</title></rect>
     <rect class="day" x="545" y="150" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 704ms"><title>2026-08-19 · 0 contributions</title></rect>
-    <rect class="day" x="545" y="164" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 721ms"><title>2026-08-20 · 4 contributions</title></rect>
+    <rect class="day" x="545" y="164" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 721ms"><title>2026-08-20 · 0 contributions</title></rect>
     <rect class="day" x="545" y="178" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 738ms"><title>2026-08-21 · 0 contributions</title></rect>
     <rect class="day" x="545" y="192" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 755ms"><title>2026-08-22 · 0 contributions</title></rect>
     <rect class="day" x="559" y="108" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 670ms"><title>2026-08-23 · 0 contributions</title></rect>
@@ -286,16 +286,16 @@
     <rect class="day" x="559" y="164" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 738ms"><title>2026-08-27 · 0 contributions</title></rect>
     <rect class="day" x="559" y="178" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 755ms"><title>2026-08-28 · 0 contributions</title></rect>
     <rect class="day" x="559" y="192" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 772ms"><title>2026-08-29 · 1 contribution</title></rect>
-    <rect class="day" x="573" y="108" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 687ms"><title>2026-08-30 · 4 contributions</title></rect>
+    <rect class="day" x="573" y="108" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 687ms"><title>2026-08-30 · 4 contributions</title></rect>
     <rect class="day" x="573" y="122" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 704ms"><title>2026-08-31 · 0 contributions</title></rect>
     <rect class="day" x="573" y="136" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 721ms"><title>2026-09-01 · 0 contributions</title></rect>
     <rect class="day" x="573" y="150" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 738ms"><title>2026-09-02 · 0 contributions</title></rect>
     <rect class="day" x="573" y="164" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 755ms"><title>2026-09-03 · 1 contribution</title></rect>
-    <rect class="day" x="573" y="178" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 772ms"><title>2026-09-04 · 2 contributions</title></rect>
+    <rect class="day" x="573" y="178" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 772ms"><title>2026-09-04 · 0 contributions</title></rect>
     <rect class="day" x="573" y="192" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 789ms"><title>2026-09-05 · 0 contributions</title></rect>
     <rect class="day" x="587" y="108" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 704ms"><title>2026-09-06 · 0 contributions</title></rect>
     <rect class="day" x="587" y="122" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 721ms"><title>2026-09-07 · 0 contributions</title></rect>
-    <rect class="day" x="587" y="136" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 738ms"><title>2026-09-08 · 5 contributions</title></rect>
+    <rect class="day" x="587" y="136" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 738ms"><title>2026-09-08 · 5 contributions</title></rect>
     <rect class="day" x="587" y="150" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 755ms"><title>2026-09-09 · 1 contribution</title></rect>
     <rect class="day" x="587" y="164" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 772ms"><title>2026-09-10 · 1 contribution</title></rect>
     <rect class="day" x="587" y="178" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 789ms"><title>2026-09-11 · 0 contributions</title></rect>
@@ -307,7 +307,7 @@
     <rect class="day" x="601" y="164" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 789ms"><title>2026-09-17 · 0 contributions</title></rect>
     <rect class="day" x="601" y="178" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 806ms"><title>2026-09-18 · 0 contributions</title></rect>
     <rect class="day" x="601" y="192" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 823ms"><title>2026-09-19 · 0 contributions</title></rect>
-    <rect class="day" x="615" y="108" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 738ms"><title>2026-09-20 · 4 contributions</title></rect>
+    <rect class="day" x="615" y="108" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 738ms"><title>2026-09-20 · 4 contributions</title></rect>
     <rect class="day" x="615" y="122" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 755ms"><title>2026-09-21 · 0 contributions</title></rect>
     <rect class="day" x="615" y="136" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 772ms"><title>2026-09-22 · 1 contribution</title></rect>
     <rect class="day" x="615" y="150" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 789ms"><title>2026-09-23 · 0 contributions</title></rect>
@@ -316,18 +316,18 @@
     <rect class="day" x="615" y="192" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 840ms"><title>2026-09-26 · 0 contributions</title></rect>
     <rect class="day" x="629" y="108" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 755ms"><title>2026-09-27 · 0 contributions</title></rect>
     <rect class="day" x="629" y="122" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 772ms"><title>2026-09-28 · 0 contributions</title></rect>
-    <rect class="day" x="629" y="136" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 789ms"><title>2026-09-29 · 7 contributions</title></rect>
+    <rect class="day" x="629" y="136" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 789ms"><title>2026-09-29 · 11 contributions</title></rect>
     <rect class="day" x="629" y="150" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 806ms"><title>2026-09-30 · 0 contributions</title></rect>
     <rect class="day" x="629" y="164" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 823ms"><title>2026-10-01 · 0 contributions</title></rect>
     <rect class="day" x="629" y="178" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 840ms"><title>2026-10-02 · 0 contributions</title></rect>
-    <rect class="day" x="629" y="192" width="11" height="11" rx="2.5" fill="#39d353" style="--delay: 857ms"><title>2026-10-03 · 11 contributions</title></rect>
-    <rect class="day" x="643" y="108" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 772ms"><title>2026-10-04 · 3 contributions</title></rect>
-    <rect class="day" x="643" y="122" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 789ms"><title>2026-10-05 · 4 contributions</title></rect>
-    <rect class="day" x="643" y="136" width="11" height="11" rx="2.5" fill="#26a641" style="--delay: 806ms"><title>2026-10-06 · 9 contributions</title></rect>
+    <rect class="day" x="629" y="192" width="11" height="11" rx="2.5" fill="#39d353" style="--delay: 857ms"><title>2026-10-03 · 19 contributions</title></rect>
+    <rect class="day" x="643" y="108" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 772ms"><title>2026-10-04 · 5 contributions</title></rect>
+    <rect class="day" x="643" y="122" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 789ms"><title>2026-10-05 · 7 contributions</title></rect>
+    <rect class="day" x="643" y="136" width="11" height="11" rx="2.5" fill="#26a641" style="--delay: 806ms"><title>2026-10-06 · 13 contributions</title></rect>
     <rect class="day" x="643" y="150" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 823ms"><title>2026-10-07 · 0 contributions</title></rect>
-    <rect class="day" x="643" y="164" width="11" height="11" rx="2.5" fill="#39d353" style="--delay: 840ms"><title>2026-10-08 · 13 contributions</title></rect>
-    <rect class="day" x="643" y="178" width="11" height="11" rx="2.5" fill="#39d353" style="--delay: 857ms"><title>2026-10-09 · 13 contributions</title></rect>
-    <rect class="day" x="643" y="192" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 874ms"><title>2026-10-10 · 4 contributions</title></rect>
+    <rect class="day" x="643" y="164" width="11" height="11" rx="2.5" fill="#39d353" style="--delay: 840ms"><title>2026-10-08 · 22 contributions</title></rect>
+    <rect class="day" x="643" y="178" width="11" height="11" rx="2.5" fill="#39d353" style="--delay: 857ms"><title>2026-10-09 · 22 contributions</title></rect>
+    <rect class="day" x="643" y="192" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 874ms"><title>2026-10-10 · 6 contributions</title></rect>
     <rect class="day" x="657" y="108" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 789ms"><title>2026-10-11 · 1 contribution</title></rect>
     <rect class="day" x="657" y="122" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 806ms"><title>2026-10-12 · 0 contributions</title></rect>
     <rect class="day" x="657" y="136" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 823ms"><title>2026-10-13 · 0 contributions</title></rect>
@@ -349,33 +349,33 @@
     <rect class="day" x="685" y="164" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 891ms"><title>2026-10-29 · 0 contributions</title></rect>
     <rect class="day" x="685" y="178" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 908ms"><title>2026-10-30 · 0 contributions</title></rect>
     <rect class="day" x="685" y="192" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 925ms"><title>2026-10-31 · 0 contributions</title></rect>
-    <rect class="day" x="699" y="108" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 840ms"><title>2026-11-01 · 4 contributions</title></rect>
+    <rect class="day" x="699" y="108" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 840ms"><title>2026-11-01 · 4 contributions</title></rect>
     <rect class="day" x="699" y="122" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 857ms"><title>2026-11-02 · 0 contributions</title></rect>
     <rect class="day" x="699" y="136" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 874ms"><title>2026-11-03 · 3 contributions</title></rect>
-    <rect class="day" x="699" y="150" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 891ms"><title>2026-11-04 · 4 contributions</title></rect>
+    <rect class="day" x="699" y="150" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 891ms"><title>2026-11-04 · 4 contributions</title></rect>
     <rect class="day" x="699" y="164" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 908ms"><title>2026-11-05 · 6 contributions</title></rect>
-    <rect class="day" x="699" y="178" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 925ms"><title>2026-11-06 · 5 contributions</title></rect>
+    <rect class="day" x="699" y="178" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 925ms"><title>2026-11-06 · 7 contributions</title></rect>
     <rect class="day" x="699" y="192" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 942ms"><title>2026-11-07 · 0 contributions</title></rect>
     <rect class="day" x="713" y="108" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 857ms"><title>2026-11-08 · 0 contributions</title></rect>
-    <rect class="day" x="713" y="122" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 874ms"><title>2026-11-09 · 1 contribution</title></rect>
-    <rect class="day" x="713" y="136" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 891ms"><title>2026-11-10 · 4 contributions</title></rect>
-    <rect class="day" x="713" y="150" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 908ms"><title>2026-11-11 · 6 contributions</title></rect>
-    <rect class="day" x="713" y="164" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 925ms"><title>2026-11-12 · 6 contributions</title></rect>
-    <rect class="day" x="713" y="178" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 942ms"><title>2026-11-13 · 3 contributions</title></rect>
-    <rect class="day" x="713" y="192" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 959ms"><title>2026-11-14 · 1 contribution</title></rect>
+    <rect class="day" x="713" y="122" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 874ms"><title>2026-11-09 · 2 contributions</title></rect>
+    <rect class="day" x="713" y="136" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 891ms"><title>2026-11-10 · 4 contributions</title></rect>
+    <rect class="day" x="713" y="150" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 908ms"><title>2026-11-11 · 11 contributions</title></rect>
+    <rect class="day" x="713" y="164" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 925ms"><title>2026-11-12 · 10 contributions</title></rect>
+    <rect class="day" x="713" y="178" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 942ms"><title>2026-11-13 · 5 contributions</title></rect>
+    <rect class="day" x="713" y="192" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 959ms"><title>2026-11-14 · 2 contributions</title></rect>
     <rect class="day" x="727" y="108" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 874ms"><title>2026-11-15 · 0 contributions</title></rect>
-    <rect class="day" x="727" y="122" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 891ms"><title>2026-11-16 · 1 contribution</title></rect>
-    <rect class="day" x="727" y="136" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 908ms"><title>2026-11-17 · 1 contribution</title></rect>
+    <rect class="day" x="727" y="122" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 891ms"><title>2026-11-16 · 2 contributions</title></rect>
+    <rect class="day" x="727" y="136" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 908ms"><title>2026-11-17 · 2 contributions</title></rect>
     <rect class="day" x="727" y="150" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 925ms"><title>2026-11-18 · 0 contributions</title></rect>
     <rect class="day" x="727" y="164" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 942ms"><title>2026-11-19 · 0 contributions</title></rect>
     <rect class="day" x="727" y="178" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 959ms"><title>2026-11-20 · 1 contribution</title></rect>
     <rect class="day" x="727" y="192" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 976ms"><title>2026-11-21 · 1 contribution</title></rect>
     <rect class="day" x="741" y="108" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 891ms"><title>2026-11-22 · 0 contributions</title></rect>
     <rect class="day" x="741" y="122" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 908ms"><title>2026-11-23 · 3 contributions</title></rect>
-    <rect class="day" x="741" y="136" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 925ms"><title>2026-11-24 · 3 contributions</title></rect>
-    <rect class="day" x="741" y="150" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 942ms"><title>2026-11-25 · 1 contribution</title></rect>
-    <rect class="day" x="741" y="164" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 959ms"><title>2026-11-26 · 1 contribution</title></rect>
-    <rect class="day" x="741" y="178" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 976ms"><title>2026-11-27 · 6 contributions</title></rect>
+    <rect class="day" x="741" y="136" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 925ms"><title>2026-11-24 · 5 contributions</title></rect>
+    <rect class="day" x="741" y="150" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 942ms"><title>2026-11-25 · 2 contributions</title></rect>
+    <rect class="day" x="741" y="164" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 959ms"><title>2026-11-26 · 2 contributions</title></rect>
+    <rect class="day" x="741" y="178" width="11" height="11" rx="2.5" fill="#26a641" style="--delay: 976ms"><title>2026-11-27 · 12 contributions</title></rect>
     <rect class="day" x="741" y="192" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 993ms"><title>2026-11-28 · 0 contributions</title></rect>
     <rect class="day" x="755" y="108" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 908ms"><title>2026-11-29 · 0 contributions</title></rect>
     <rect class="day" x="755" y="122" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 925ms"><title>2026-11-30 · 0 contributions</title></rect>
@@ -384,11 +384,11 @@
     <rect class="day" x="755" y="164" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 976ms"><title>2026-12-03 · 1 contribution</title></rect>
     <rect class="day" x="755" y="178" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 993ms"><title>2026-12-04 · 0 contributions</title></rect>
     <rect class="day" x="755" y="192" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 1010ms"><title>2026-12-05 · 3 contributions</title></rect>
-    <rect class="day" x="769" y="108" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 925ms"><title>2026-12-06 · 3 contributions</title></rect>
-    <rect class="day" x="769" y="122" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 942ms"><title>2026-12-07 · 6 contributions</title></rect>
+    <rect class="day" x="769" y="108" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 925ms"><title>2026-12-06 · 6 contributions</title></rect>
+    <rect class="day" x="769" y="122" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 942ms"><title>2026-12-07 · 10 contributions</title></rect>
     <rect class="day" x="769" y="136" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 959ms"><title>2026-12-08 · 0 contributions</title></rect>
-    <rect class="day" x="769" y="150" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 976ms"><title>2026-12-09 · 2 contributions</title></rect>
-    <rect class="day" x="769" y="164" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 993ms"><title>2026-12-10 · 4 contributions</title></rect>
+    <rect class="day" x="769" y="150" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 976ms"><title>2026-12-09 · 3 contributions</title></rect>
+    <rect class="day" x="769" y="164" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 993ms"><title>2026-12-10 · 4 contributions</title></rect>
     <rect class="day" x="769" y="178" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 1010ms"><title>2026-12-11 · 2 contributions</title></rect>
     <rect class="day" x="769" y="192" width="11" height="11" rx="2.5" fill="#006d32" style="--delay: 1027ms"><title>2026-12-12 · 6 contributions</title></rect>
     <rect class="day" x="783" y="108" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 942ms"><title>2026-12-13 · 0 contributions</title></rect>
@@ -402,8 +402,9 @@
     <rect class="day" x="797" y="122" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 976ms"><title>2026-12-21 · 0 contributions</title></rect>
     <rect class="day" x="797" y="136" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 993ms"><title>2026-12-22 · 0 contributions</title></rect>
     <rect class="day" x="797" y="150" width="11" height="11" rx="2.5" fill="#212b36" style="--delay: 1010ms"><title>2026-12-23 · 0 contributions</title></rect>
+    <rect class="day" x="797" y="164" width="11" height="11" rx="2.5" fill="#0e4429" style="--delay: 1027ms"><title>2026-12-24 · 5 contributions</title></rect>
     <path d="M24 211.5H836" stroke="#27323d"/>
-    <text x="24" y="235" fill="#dce4eb" font-size="13">305 visible contributions in the last year</text>
+    <text x="24" y="235" fill="#dce4eb" font-size="13">378 visible contributions in the last year</text>
     <text x="695" y="235" fill="#a4b3c1" font-size="11">Less</text>
     <rect x="728" y="225" width="11" height="11" rx="2.5" fill="#212b36"/>
     <rect x="742" y="225" width="11" height="11" rx="2.5" fill="#0e4429"/>
