@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="438" height="416" viewBox="0 0 438 416" role="img" aria-labelledby="title description">
   <title id="title">Contribution stats for BelalBassem</title>
-  <desc id="description">Current streak 0 days. Longest streak 6 days. Contributions 378. Active days 75 / 371. Best day 22. Average per active day 5.0. Includes a monthly bar chart.</desc>
+  <desc id="description">Current streak 0 days. Longest streak 6 days. Contributions 366. Active days 72 / 366. Best day 22. Average per active day 5.1. Includes a monthly bar chart.</desc>
   <style>
     @keyframes reveal { from { opacity: 0; } to { opacity: 1; } }
     @keyframes grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
@@ -29,13 +29,13 @@
     <g class="tile" transform="translate(16 129)" style="--delay: 252ms">
       <rect width="198" height="71" rx="7" fill="#151e28" stroke="#293747"/>
       <text x="12" y="19" fill="#a4b3c1" font-size="12">Contributions</text>
-      <text x="12" y="45" fill="#f0f5fa" font-size="25" font-weight="700">378<tspan dx="6" fill="#a4b3c1" font-size="12" font-weight="400"></tspan></text>
+      <text x="12" y="45" fill="#f0f5fa" font-size="25" font-weight="700">366<tspan dx="6" fill="#a4b3c1" font-size="12" font-weight="400"></tspan></text>
       <text x="12" y="61" fill="#a4b3c1" font-size="11">Visible in the last year</text>
     </g>
     <g class="tile" transform="translate(224 129)" style="--delay: 328ms">
       <rect width="198" height="71" rx="7" fill="#151e28" stroke="#293747"/>
       <text x="12" y="19" fill="#a4b3c1" font-size="12">Active days</text>
-      <text x="12" y="45" fill="#f0f5fa" font-size="25" font-weight="700">75<tspan dx="6" fill="#a4b3c1" font-size="12" font-weight="400">/ 371</tspan></text>
+      <text x="12" y="45" fill="#f0f5fa" font-size="25" font-weight="700">72<tspan dx="6" fill="#a4b3c1" font-size="12" font-weight="400">/ 366</tspan></text>
       <text x="12" y="61" fill="#a4b3c1" font-size="11">20% of days shown</text>
     </g>
     <g class="tile" transform="translate(16 208)" style="--delay: 404ms">
@@ -47,14 +47,14 @@
     <g class="tile" transform="translate(224 208)" style="--delay: 480ms">
       <rect width="198" height="71" rx="7" fill="#151e28" stroke="#293747"/>
       <text x="12" y="19" fill="#a4b3c1" font-size="12">Average per active day</text>
-      <text x="12" y="45" fill="#f0f5fa" font-size="25" font-weight="700">5.0<tspan dx="6" fill="#a4b3c1" font-size="12" font-weight="400"></tspan></text>
+      <text x="12" y="45" fill="#f0f5fa" font-size="25" font-weight="700">5.1<tspan dx="6" fill="#a4b3c1" font-size="12" font-weight="400"></tspan></text>
       <text x="12" y="61" fill="#a4b3c1" font-size="11">Contributions</text>
     </g>
     <rect x="16" y="292" width="406" height="110" rx="7" fill="#151e28" stroke="#293747"/>
     <text x="28" y="311" fill="#a4b3c1" font-size="12">Contributions per month</text>
     <text x="410" y="311" text-anchor="end" fill="#75df9f" font-size="10">Peak Oct 2026 · 98</text>
     <path d="M28 378.5H410" stroke="#334353"/>
-    <rect class="bar" x="35.69" y="371" width="14" height="7" rx="1.5" fill="#389e70" style="--delay: 510ms"><title>December 2025 · 12</title></rect>
+    <rect class="bar" x="35.69" y="377" width="14" height="1" rx="1.5" fill="#4b6171" style="--delay: 510ms"><title>December 2025 · 0</title></rect>
     <text x="42.69" y="393" fill="#a4b3c1" font-size="9" text-anchor="middle">Dec</text>
     <rect class="bar" x="65.08" y="377" width="14" height="1" rx="1.5" fill="#4b6171" style="--delay: 544ms"><title>January 2026 · 0</title></rect>
     <text x="72.08" y="393" fill="#a4b3c1" font-size="9" text-anchor="middle">Jan</text>
